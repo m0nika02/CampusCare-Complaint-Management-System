@@ -89,3 +89,30 @@ The project uses a MySQL database named `campuscare_db` with four tables:
 ## Author
 
 Developed as an MCA academic project.
+
+
+## Application Screenshots
+
+### 1. Home Page
+![CampusCare Home Page](screenshots/home.png)
+
+### 2. Student Registration
+![Student Registration](screenshots/studentregistration.png)
+
+### 3. Student Login
+![Student Login](screenshots/studentlogin.png)
+
+### 4. Student Dashboard
+![Student Dashboard](screenshots/studentdash.png)
+
+### 5. Submit Complaint
+![Complaint Form](screenshots/complaintform.png)
+
+### 6. My Complaints
+![My Complaints](screenshots/mycomplaints.png)
+
+### 7. Admin Login
+![Admin Login](screenshots/adminlogin.png)
+
+### 8. Admin Dashboard
+![Admin Dashboard](screenshots/admindash.png)
