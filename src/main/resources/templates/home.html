@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>CampusCare - Home</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f3f6fc;
+            color: #1f2937;
+        }
+
+        /* Header */
+        .hero {
+            background: linear-gradient(135deg, #172554, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 75px 20px 100px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin: 0 0 15px;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 span {
+            color: #bfdbfe;
+        }
+
+        .hero h2 {
+            font-size: 21px;
+            font-weight: normal;
+            margin: 0 0 15px;
+        }
+
+        .hero p {
+            font-size: 15px;
+            color: #dbeafe;
+            max-width: 650px;
+            line-height: 1.7;
+            margin: auto;
+        }
+
+        /* Main Section */
+        .container {
+            max-width: 950px;
+            margin: -45px auto 60px;
+            padding: 0 20px;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-heading h2 {
+            font-size: 27px;
+            color: #172554;
+            margin-bottom: 10px;
+        }
+
+        .section-heading p {
+            color: white;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        /* Portal Cards */
+        .portal-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .portal-card {
+            background-color: white;
+            padding: 35px 30px;
+            border-radius: 14px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.09);
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .portal-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.13);
+        }
+
+        .portal-icon {
+            width: 65px;
+            height: 65px;
+            background-color: #dbeafe;
+            color: #2563eb;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .admin-icon {
+            background-color: #e0e7ff;
+            color: #3730a3;
+        }
+
+        .portal-card h3 {
+            font-size: 23px;
+            color: #172554;
+            margin-bottom: 12px;
+        }
+
+        .portal-card p {
+            color: #6b7280;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            min-height: 45px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: block;
+            padding: 13px;
+            margin-top: 13px;
+            border-radius: 7px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        .admin-btn {
+            background-color: #3730a3;
+        }
+
+        .admin-btn:hover {
+            background-color: #312e81;
+        }
+
+        .secondary-btn {
+            background-color: white;
+            color: #2563eb;
+            border: 1px solid #2563eb;
+        }
+
+        .secondary-btn:hover {
+            background-color: #eff6ff;
+        }
+
+        .admin-secondary-btn {
+            color: #3730a3;
+            border-color: #3730a3;
+        }
+
+        .admin-secondary-btn:hover {
+            background-color: #eef2ff;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #172554;
+            color: #dbeafe;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 650px) {
+            .hero {
+                padding: 55px 20px 85px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero h2 {
+                font-size: 18px;
+            }
+
+            .portal-container {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                margin-top: -35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero">
+
+        <h1>Welcome to Campus<span>Care</span></h1>
+
+<h2>College Complaint and Grievance Management System</h2>
+
+        <p>
+            A smarter way to connect students and administrators.
+            Submit complaints, track their progress and receive
+            updates through one convenient platform.
+        </p>
+
+    </div>
+
+    <!-- Portal Section -->
+    <div class="container">
+
+        <div class="section-heading">
+            
+            <p>Select your portal to continue.</p>
+        </div>
+
+        <div class="portal-container">
+
+            <!-- Student Portal -->
+            <div class="portal-card">
+
+                <div class="portal-icon">
+                    S
+                </div>
+
+                <h3>Student Portal</h3>
+
+                <p>
+                    Register your account, submit college complaints
+                    and track their status and administrator remarks.
+                </p>
+
+                <a th:href="@{/login}" class="btn">
+                    Student Login
+                </a>
+
+                <a th:href="@{/register}"
+                   class="btn secondary-btn">
+                    Student Registration
+                </a>
+
+            </div>
+
+            <!-- Admin Portal -->
+            <div class="portal-card">
+
+                <div class="portal-icon admin-icon">
+                    A
+                </div>
+
+                <h3>Admin Portal</h3>
+
+                <p>
+                    Manage student complaints, update complaint
+                    statuses and communicate through remarks.
+                </p>
+
+                <a th:href="@{/admin/login}"
+                   class="btn admin-btn">
+                    Admin Login
+                </a>
+
+                <div style="margin-top: 20px; color: #6b7280; font-size: 13px;">
+                    Restricted access for authorized administrators
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2026 CampusCare. All rights reserved.</p>
+    </div>
+
+</body>
+</html>
